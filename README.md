@@ -2,7 +2,7 @@
 
 True-to-scale full front vinyl wrap design templates, contour cutline, hardware placement guides, artwork zone map, and a 1:1 A4 paper fit-check template for an 8-string multiscale electric guitar front wrap (no interior hardware cutouts — hardware remains mounted and is trimmed in place).
 
-> These files **contain no photographs**. This project is **not affiliated with Harley Benton or Thomann**; all product names and trademarks belong to their respective owners.
+> These files **contain no photographs**. This project is **not affiliated with Harley Benton or Thomann**; all product names and trademarks belong to their respective owners. Also Note a lot of this was done with the help of AI so think of that what you will
 
 ---
 
